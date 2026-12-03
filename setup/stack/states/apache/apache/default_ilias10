@@ -1,6 +1,6 @@
 <VirtualHost *:80>
   ServerAdmin root@concepts-and-training.de
-  DocumentRoot /var/www/html/
+  DocumentRoot /var/www/html/public
 
   Alias /{{ doil_project_name }}/adminer /var/www/adminer
   Alias /{{ doil_project_name }} /var/www/html/public
