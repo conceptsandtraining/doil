@@ -9,7 +9,7 @@ use Symfony\Component\Console\Command\Command;
 
 class App extends Application
 {
-    const NAME = "Doil Version 20261110 - build 2026-11-10";
+    const NAME = "Doil Version 20261203 - build 2026-12-03";
 
     public function __construct(Command ...$commands)
     {
